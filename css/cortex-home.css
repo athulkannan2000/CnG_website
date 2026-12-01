@@ -353,3 +353,8 @@ body { background: #f7f5ee; }
   .footer-main { grid-template-columns: 1fr; }
   .footer-brand { grid-column: auto; }
 }
+.feature-image-wrap img { display: block; visibility: visible; opacity: 1; }
+@media (max-width: 767px) {
+  .feature-image-wrap { width: 100%; height: clamp(260px, 72vw, 330px); min-height: 0; flex: 0 0 auto; }
+  .feature-image-wrap img { object-position: 42% center; }
+}
